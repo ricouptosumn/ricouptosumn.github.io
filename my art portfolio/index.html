@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Art Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">MY PORTFOLIO</a>
+
+            <a href="#work" class="nav-link">My Work ↓</a>
+        </nav>
+    </header>
+
+    <!-- Introduction -->
+    <main>
+        <section id="home" class="intro">
+
+            <p class="eyebrow">DIGITAL MEDIA • CREATIVE PORTFOLIO</p>
+
+            <h1>Hi, I'm <span>Ricardo Mickens II.</span></h1>
+
+            <p class="intro-text">
+                I am a multimedia artist. This gallery will contain works made digitally. I believe that our entire world is a grand work of art, from the skies to the land, to ourselves and each individual detail. Please enjoy the works that were inspired by the World, and all of us in it.
+
+            </p>
+
+            <a href="#work" class="explore-button">
+                Explore My Work ↓
+            </a>
+
+        </section>
+
+        <!-- Gallery -->
+        <section id="work" class="gallery-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Digital Arts</p>
+                    <h2>My Work</h2>
+                </div>
+
+                <p class="gallery-note">
+                    A collection of my digital media projects. Enjoy
+                </p>
+            </div>
+
+            <div class="gallery">
+
+                <!-- Project 1 -->
+                <article class="project">
+                    <img
+                        src="images/project1.jpeg"
+                        alt="Digital Collage"
+                        class="project-image"
+                        data-title="Abstract Composition"
+                    >
+
+                    <div class="project-info">
+                        <h3>United</h3>
+                        <p>
+                            An exploration of combining essentail black comic heroes 
+                            into a side-by-side viewing.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project">
+                    <img
+                        src="images/project2.png"
+                        alt="Processing Artwork"
+                        class="project-image"
+                        data-title="Processing Artwork"
+                    >
+
+                    <div class="project-info">
+                        <h3>Processing?</h3>
+                        <p>
+                            A creative endeavor fuled by the question, can you use computer code to recreate art?
+                        </p>
+                    </div>
+                       <!-- Processing Screen Recording -->
+    <video class="project-video" controls preload="metadata">
+        <source
+            src="media/processing-screen-recording.mp4"
+            type="video/mp4"
+        >
+        Your browser does not support video playback.
+    </video>
+
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project">
+                    <img
+                        src="images/project3.png"
+                        alt="Blender"
+                        class="project-image"
+                        data-title="Digital Illustration"
+                    >
+
+                    <div class="project-info">
+                        <h3>Throw It In A Blender</h3>
+                        <p>
+                            A rough journey of the 3D artspace.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Project 4 -->
+                <article class="project">
+                    <img
+                        src="images/project4.jpg"
+                        alt="Knot Over Here"
+                        class="project-image"
+                        data-title="Logo Design"
+                    >
+
+                    <div class="project-info">
+                        <h3>Knot Over Here</h3>
+                        <p>
+                            Another attempt in forging the logo design for my imaginary 
+                            massage gun online store.
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+    </main>
+
+    <!-- Image Enlargement Viewer -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+
+        <button
+            class="close-button"
+            id="closeButton"
+            aria-label="Close enlarged image"
+        >
+            &times;
+        </button>
+
+        <img id="lightboxImage" src="" alt="">
+
+        <p id="lightboxTitle"></p>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Ricardo Mickens II | Art Portfolio</p>
+        <p>Created with creativity and curiosity.</p>
+    </footer>
+
+    
+<script src="script.js" defer></script>
+</body>
+</html>
